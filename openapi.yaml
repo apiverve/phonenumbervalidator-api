@@ -39,6 +39,7 @@ paths:
           description: >-
             The two-letter country code of the phone number (e.g., us, uk).
             Optional when the number is in international format starting with +
+            or 00
           example: us
       responses:
         '200':
