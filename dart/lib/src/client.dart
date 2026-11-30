@@ -50,7 +50,7 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [number] (required) - The phone number to validate
-/// * [country] - The two-letter country code of the phone number (e.g., us, uk). Optional when the number is in international format starting with + [minLength: 2, maxLength: 2]
+/// * [country] - The two-letter country code of the phone number (e.g., us, uk). Optional when the number is in international format starting with + or 00 [minLength: 2, maxLength: 2]
 class PhonenumbervalidatorClient {
   final String apiKey;
   final String baseUrl;
