@@ -44,6 +44,8 @@ declare module '@apiverve/phonenumbervalidator' {
       formatted:                 Formatted;
       riskScore:                 number | null;
       riskLevel:                 null | string;
+      originalCarrier:           null;
+      rangeType:                 null;
   }
   
   interface Formatted {
