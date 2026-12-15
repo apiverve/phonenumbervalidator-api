@@ -237,7 +237,9 @@ A real response from the Phone Number Validator API:
       "e164": "+18165551017"
     },
     "riskScore": 0,
-    "riskLevel": "low"
+    "riskLevel": "low",
+    "originalCarrier": null,
+    "rangeType": null
   }
 }
 ```

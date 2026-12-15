@@ -86,6 +86,8 @@ paths:
                     e164: '+18165551017'
                   riskScore: 0
                   riskLevel: low
+                  originalCarrier: null
+                  rangeType: null
         '401':
           description: Your request was not authorized, or your API Key was invalid
         '404':
