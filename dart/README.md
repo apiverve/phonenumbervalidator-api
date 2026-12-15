@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_phonenumbervalidator: ^1.2.7
+  apiverve_phonenumbervalidator: ^1.2.8
 ```
 
 Then run:
@@ -78,7 +78,9 @@ void main() async {
       "e164": "+18165551017"
     },
     "riskScore": 0,
-    "riskLevel": "low"
+    "riskLevel": "low",
+    "originalCarrier": null,
+    "rangeType": null
   }
 }
 ```

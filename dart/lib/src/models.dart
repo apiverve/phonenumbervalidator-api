@@ -75,6 +75,8 @@ class PhonenumbervalidatorData {
   PhonenumbervalidatorDataFormatted? formatted;
   num? riskScore;
   String? riskLevel;
+  dynamic originalCarrier;
+  dynamic rangeType;
 
   PhonenumbervalidatorData({
     this.country,
@@ -96,6 +98,8 @@ class PhonenumbervalidatorData {
     this.formatted,
     this.riskScore,
     this.riskLevel,
+    this.originalCarrier,
+    this.rangeType,
   });
 
   factory PhonenumbervalidatorData.fromJson(Map<String, dynamic> json) => PhonenumbervalidatorData(
@@ -118,6 +122,8 @@ class PhonenumbervalidatorData {
       formatted: json['formatted'] != null ? PhonenumbervalidatorDataFormatted.fromJson(json['formatted']) : null,
       riskScore: json['riskScore'],
       riskLevel: json['riskLevel'],
+      originalCarrier: json['originalCarrier'],
+      rangeType: json['rangeType'],
     );
 }
 
