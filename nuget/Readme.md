@@ -400,7 +400,9 @@ using (var apiClient = new PhoneNumberValidatorAPIClient("[YOUR_API_KEY]"))
       "e164": "+18165551017"
     },
     "riskScore": 0,
-    "riskLevel": "low"
+    "riskLevel": "low",
+    "originalCarrier": null,
+    "rangeType": null
   }
 }
 ```

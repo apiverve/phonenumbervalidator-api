@@ -88,6 +88,12 @@ namespace APIVerve.API.PhoneNumberValidator
 
         [JsonProperty("riskLevel")]
         public string RiskLevel { get; set; }
+
+        [JsonProperty("originalCarrier")]
+        public object OriginalCarrier { get; set; }
+
+        [JsonProperty("rangeType")]
+        public object RangeType { get; set; }
     }
 
     public partial class Formatted
