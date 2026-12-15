@@ -97,7 +97,9 @@ $client = new Client(
       "e164": "+18165551017"
     },
     "riskScore": 0,
-    "riskLevel": "low"
+    "riskLevel": "low",
+    "originalCarrier": null,
+    "rangeType": null
   }
 }
 ```
